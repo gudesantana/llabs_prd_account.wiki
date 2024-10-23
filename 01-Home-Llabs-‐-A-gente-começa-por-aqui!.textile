@@ -1,0 +1,22 @@
+**Bem-vindo ao wiki do llabs_prd_account!**
+Esse repositório llabs_prd_account ajuda na criação de conta na AWS utilizando o terraform.
+Como a primeira conta da organização criamos via GUI esse código server para import posterior da configuração da conta Root.
+
+Mas primeiro para uso do repositório, vamos fazer alguns ajustes:
+* Configuração do git:
+Faça o download do git no endereço https://git-scm.com/downloads. Instale o pacote conforme a versão do seu sistema operacional
+* Utilize qualquer editor de código como sublime, Atom ou VsCode. Neste exemplo vamos utilizar o VsCode:
+Faça o download do VsCode no endereço https://code.visualstudio.com/download. Instale o pacote conforme a versão do seu sistema operacional
+* Instalação do AWS CLI:
+Faça o download do  AWS CLI no endereço https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html. Instale o pacote conforme a versão do seu sistema operacional.
+* Instalação do terraform:
+Faça o download do terraform no endereço https://developer.hashicorp.com/terraform/install. Instale o pacote conforme a versão do seu sistema operacional.
+Abra o Vscode e efetue login VsCode para clone e versionamento do código.
+      
+
+
+
+
+
+
+
